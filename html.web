@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Keerthana Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 80%;
+            margin: 40px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 30px;
+        }
+
+        p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+            color: white;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        .linkedin {
+            background-color: #0077b5;
+        }
+
+        .linkedin:hover {
+            background-color: #005582;
+        }
+
+        .github {
+            background-color: #24292e;
+        }
+
+        .github:hover {
+            background-color: #000;
+        }
+
+        .resume {
+            background-color: #28a745;
+        }
+
+        .resume:hover {
+            background-color: #1e7e34;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PROFILE SECTION FIRST -->
+    <div class="profile">
+        <h1>V. Keerthana</h1>
+        <p><b>B.Tech – Information Technology</b></p>
+        <p>A passionate IT graduate interested in Data Analytics and Web Development.</p>
+    </div>
+
+    <!-- INTERNSHIP SECTION -->
+    <h2>Internship Experience</h2>
+    <p>
+        Completed Short-Term Internship in <b>Data Analytics</b><br>
+        Organized by ExcelR Edtech Pvt. Ltd.<br>
+        In collaboration with Andhra Pradesh State Council of Higher Education<br>
+        (28th May 2025 – 30th June 2025)
+    </p>
+
+    <!-- SOCIAL LINKS -->
+    <h2>Connect With Me</h2>
+
+    <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-ID"
+       target="_blank"
+       class="btn linkedin">
+       LinkedIn Profile
+    </a>
+
+    <a href="https://github.com/YOUR-GITHUB-ID"
+       target="_blank"
+       class="btn github">
+       GitHub Profile
+    </a>
+
+    <br>
+
+    <!-- RESUME BUTTON -->
+    <a href="VKeerthana_Resume.pdf"
+       target="_blank"
+       class="btn resume">
+       Download Resume
+    </a>
+
+</div>
+
+</body>
+</html>
